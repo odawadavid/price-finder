@@ -6,7 +6,7 @@ st.set_page_config(page_title='Product Finder', layout='centered')
 
 @st.cache_data
 def load_data():
-    return pd.read_csv("C:/Users/admin/OneDrive/Desktop/WebScraping/nikon_camera.csv")
+    return pd.read_csv("nikon_camera.csv")
 
 df = load_data()
 
